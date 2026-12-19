@@ -64,6 +64,8 @@ A selection of my public work in AI, developer tools, and embedded systems.
 - **[Timewo Macropad](https://github.com/ti014/timewo-macropad)** — ESP32 BLE macropad: one firmware for many boards (C3/S3/ESP32), Windows app to configure keys, rename, remap GPIO and flash firmware
 <!-- FEATURED:END -->
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-6D28D9?style=flat-square)](https://ti014.github.io/timewo-macropad/) ![ESP32](https://img.shields.io/badge/ESP32-334155?style=flat-square) ![BLE](https://img.shields.io/badge/BLE-334155?style=flat-square)
+
 
 ## 🔥 Activity
 
