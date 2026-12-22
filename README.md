@@ -63,3 +63,9 @@ A selection of my public work in AI, developer tools, and embedded systems.
 
 ![GitHub contribution streak](https://streak-stats.demolab.com/?user=ti014&theme=tokyonight&hide_border=true&card_width=495&background=1a1b27)
 
+## Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" alt="Developer quote" />
+</p>
+
